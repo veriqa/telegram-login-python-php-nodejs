@@ -7,11 +7,11 @@
 # Before `docker compose up -d`: fill .env from .env.example and export the HTTPS certificate into
 # certs/ (README, "Run it").
 
-name: telegram-passwordless-login
+name: telegram-login-python-php-nodejs
 
 services:
   veriqa:
-    image: registry.gitlab.com/veriqa/veriqa:0.7.1
+    image: veriqa/veriqa
     restart: unless-stopped
     ports:
       - "8443:8443"
